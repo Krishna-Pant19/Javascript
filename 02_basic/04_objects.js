@@ -66,6 +66,20 @@ console.log(obj1 + obj2) // output will be [object Object][object Object] becaus
 
 console.log(Object.assign(obj1,obj2)) // output will be {1:"a",2:"b",3:"c",4:"d"} because it is possible to merge two objects together using object.assign method
 
+console.log(Object.assign ({},obj1,obj2)) // Same output but better way to write 
 
+console.log({...obj1,...obj2}) // Same output but better way to write using spread operator
 
+console.log(Object.hasOwn(obj2, 4)) // Checks if obj2 has a property with key 4
+console.log(Object.hasOwn(obj1,2)) // Checks if obj1 has a property with key 2 returns boolean true or false 
+
+obj4 = {
+    name:"krishna",
+    class:"F3",
+    rollno:"22",
+    colllege:"JSSSTU"
+}
+
+console.log(obj4.hasOwnProperty("class"))  // returns true or false boolean value
+console.log(obj4.hasOwnProperty("rollno")) // returns true or false boolean value
 
