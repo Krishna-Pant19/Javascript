@@ -83,3 +83,44 @@ obj4 = {
 console.log(obj4.hasOwnProperty("class"))  // returns true or false boolean value
 console.log(obj4.hasOwnProperty("rollno")) // returns true or false boolean value
 
+
+//Object Destructing in Javascript
+
+//Suppose we have an object student and we want to extract the values of name,class and rollno etc so we can use object destructing in javascript to extract the values of name,class and rollno etc from the student object
+// const {key1,key2,key3} = objectName; // Syntax for object destructing 
+
+
+const student = {
+    name:"krishna",
+    class:"F3",
+    rollno:"22",
+}
+
+const {name, class:studentClass , rollno} = student; //We wrote class:studentClass because class is a reserved keyword in javascript so we cannot use it as a variable name so we used studentClass instead of class
+console.log(name) // output:krishna
+console.log(studentClass) // output will be F3 because we used studentClass instead of class 
+console.log(rollno) // output:22
+
+
+//Changing variable names during destructing
+// What if we want to extract the values but also stroe them in different variables 
+
+const {name:StudentName, class:StudentClass, rollno:StudentRollNo} = student;
+console.log(StudentName) // output:krishna
+console.log(StudentClass) // output will be F3 because we used StudentClass instead of class
+console.log(StudentRollNo) // output:22
+
+//Default values in desturcting
+//Suppose an object doesn't contain any particular property 
+
+const student2 = {
+    name:"krishna",
+    rollno:"22",
+    college:"JSSSTU"
+}
+
+console.log(student2) // output as expected
+
+const{ branch = "ISE"} = student2;
+console.log(student2.branch) // output will be undefined because branch is not present in student2 object but we can give a default value to branch property using destructing so that if branch is not present in student2 object then it will take the default value of branch which is ISE
+console.log(branch) // output will be ISE because we gave a default value to branch property using destructing
