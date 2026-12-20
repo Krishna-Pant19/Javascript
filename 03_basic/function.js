@@ -68,7 +68,7 @@ function f1(name = "GOAT"){
 }
 
 f1("Krishna");
-f1(); // here got is used as default value therfore it get printed as a default value
+f1(); // here got is used as default value therefore it get printed as a default value
 
 
 //Function with parameters and non-parameters
