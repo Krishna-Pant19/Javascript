@@ -140,3 +140,15 @@ function CalculatingCartValue(...num1){
 }
 
 console.log(CalculatingCartValue(100,200,300,400,500)) //output will be in an array [100,200,300,400,500]
+
+//we used this to learn how to put all the values in an array then we can apply loop to add the values 
+//This is called Rest operators 
+
+//Passing array through function
+
+const arr1 = [100,200,300,400,500]
+
+function PassingArr(arr1){
+    return(arr1)              //output will [100,200,300,400,500]
+}
+console.log(arr1[1])          // output is 200
