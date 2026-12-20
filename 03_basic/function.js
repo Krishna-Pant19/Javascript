@@ -61,7 +61,7 @@ const value = add(8,4)
 console.log(Math.max(value*5,50)) // here value*5 is more which is 60 therefore the max will print which is the output
 
 //Default value in function
-//When no value is assigned avascript prints default value
+//When no value is assigned javascript prints default value
 
 function f1(name = "GOAT"){
     console.log("hello"+ name)
@@ -69,6 +69,5 @@ function f1(name = "GOAT"){
 
 f1("Krishna");
 f1(); // here got is used as default value therfore it get printed as a default value
-
 
 
