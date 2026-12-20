@@ -71,3 +71,72 @@ f1("Krishna");
 f1(); // here got is used as default value therfore it get printed as a default value
 
 
+//Function with parameters and non-parameters
+
+//With non-parameters-Here the function always displays only one type of output 
+
+function welcome(){
+    console.log("welcome to javascript")
+}
+
+welcome();
+
+//With parameters-Here the function display different kinds of output as you want and can be changed 
+
+function welcome(name){
+    console.log("welcome to javascript" + name)
+}
+
+welcome("Krishna");
+
+
+//Function Expression-It's an another way to create the function 
+
+const func1 = function greet(name){
+    console.log("Hello" + name)
+}
+
+greet("Krishna")
+
+
+//Arrow Function-Shorter way to write function in javascript using arrow
+
+//Normal method
+
+function add(a,b){
+    return(a+b)
+}
+
+console.log(add(10,20)) //output will be 30
+
+//Arrow Function
+
+const add1=(a,b) => {
+    return a+b;
+}
+
+console.log(add1(10,20))
+
+//We can make it even shorter with
+
+const add2=(a,b) => a+b;
+console.log(add2(10,20))
+
+const sub=(num1,num2) => num1-num2;
+console.log(sub(40,20))
+
+
+
+//Logic building-There is a case for example where you want to do sum user add to cart things but you don't know how much things gonna be added and you have to do it and for this...
+
+function sumofCart(num1){
+    return num1
+}
+
+console.log(sumofCart(100,200,300,400,500)); //so here the price has not been calculated and output we get is 100
+
+function CalculatingCartValue(...num1){
+    return num1
+}
+
+console.log(CalculatingCartValue(100,200,300,400,500)) //output will be in an array [100,200,300,400,500]
