@@ -66,6 +66,61 @@ if(true){
 }
 console.log(c); // output will be 30
 
-//So,what happened in case of var it can be accessed from outsid and inside both becuase it not an block scope 
+//So,what happened in case of var it can be accessed from outside and inside both because it not an block scope 
 
+//Scope Chain 
+
+function one(){
+    let a = 10;
+
+    function two(){
+        let b = 20;
+        console.log(b);
+        console.log(a);
+    }
+
+    two()
+}
+//   one()
+
+
+//The most inner function can access the output the the outer function but on the ohter hand outer function can't access the inner function
+
+function three(){
+    let c = 30;
+    console.log(c)
+    console.log(d);
+
+    function four(){
+        let d = 40;
+    }
+    four() 
+}
+
+//three()
+
+//Here the output will be for c will be found that's 30
+//But for d the output will not be found because it's an inner function and it can't be accessed from outside therefore the function will be ReferenceError :d is not defined 
+
+function addone(num){
+        return num + 1;
+}
+
+console.log(addone(5)) // Output will be 6
+
+const addtwo = function(num){
+    return num + 2
+}
+
+console.log(addtwo(5))
+
+//Hoisting in js-suppose you wrote console.log before writing the the function then also the code will run this is called hoisting in js.
+
+console.log(addthree(5)) 
+
+function addthree(num){
+    return num + 3
+}
+
+console.log(addthree(5))
 
