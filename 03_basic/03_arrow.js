@@ -58,3 +58,6 @@ AddThree(3,4,5) // 12 becuase isme direct print huahai value return nhi that's w
 
 const SubTwo =(num1,num2) => num1-num2;
 console.log(SubTwo(5,2))  //Output will be 3
+
+const MulTwo = (num1,num2) => num1*num2;
+console.log(MulTwo(3,3)) // output will be 9
